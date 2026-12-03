@@ -683,13 +683,15 @@
 <li><strong>Text (string)</strong>: Emmagatzema una llista de caràcters entre cometes, ja siguen simples o dobles. Si el text conté cometes, cal anar amb compte de no utilitzar internament les cometes utilitzades per a definir la cadena de text o bé escapant aquestes:</li>
 </ul>
 <div class="language-js highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="kd">var</span><span class="w"> </span><span class="nx">text</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;Aquesta frase utilitza &#39;cometes simples&#39;&quot;</span>
-</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="kd">var</span><span class="w"> </span><span class="nx">text</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">&#39;Aquesta frase utilitza &quot;cometes dobles escapades&quot;&#39;</span>
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="kd">var</span><span class="w"> </span><span class="nx">text</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;Aquesta frase utilitza \&quot;cometes dobles escapades\&quot;&quot;</span>
 </span></code></pre></div>
-<p>En les cadenes de text també podem incloure:
-  * Salt de línia: <code>\n</code>
-  * Tabulador: <code>\t</code>
-  * Barra inclinada: <code>\\</code>
-  * Cometes escapades: <code>\"</code> o <code>\'</code></p>
+<p>En les cadenes de text també podem incloure:</p>
+<ul>
+<li>Salt de línia: <code>\n</code></li>
+<li>Tabulador: <code>\t</code></li>
+<li>Barra inclinada: <code>\\</code></li>
+<li>Cometes escapades: <code>\"</code> o <code>\'</code></li>
+</ul>
 <p><strong>Conversió de tipus</strong></p>
 <p>La conversió de tipus es realitza de manera automàtica. En cas d'ambigüitat, s'utilitzen prioritats.</p>
 <p><strong>Exemple</strong>: <code>'10'+3</code> suma un string i un number. En aquest cas, té prioritat la cadena de caràcters, per la qual cosa el <em>number</em> 3 es converteix a <em>string</em> '3'. En canvi, quan es tracta del <code>+</code> unari, només s'aplica a nombres, per la qual cosa <code>+ '20'</code> representa el número 20.</p>
@@ -699,6 +701,12 @@
 </span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>&quot;13&quot; + 7 =&gt; &quot;137&quot;
 </span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>+&quot;13&quot; + 7 =&gt; 20
 </span></code></pre></div>
+<div class="admonition note">
+<p class="admonition-title">Conversió de variables a Number i altres mètodes de Number</p>
+<ul>
+<li><a href="https://www.w3schools.com/js/js_number_methods.asp">W3Schools</a></li>
+</ul>
+</div>
 <ul>
 <li><strong>Tipus lògic</strong>: Pot contindre els valors <em>true</em> i <em>false</em>.</li>
 </ul>
